@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEA-LIFE TSURIGASAKI｜千葉・一宮の一棟貸切プライベートヴィラ</title>
+  <meta name="description" content="千葉・一宮エリアの一日一組限定プライベートヴィラ。温水プール、サウナ、ジャグジー、BBQを家族や仲間と貸切で楽しめます。最大19名、ペット相談可。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ここからヘッダーです。ロゴやメニュー名を変更できます -->
+  <header class="site-header" id="top">
+    <a class="logo" href="#top" aria-label="SEA-LIFE TSURIGASAKI トップへ">
+      <span class="logo-main">SEA-LIFE</span>
+      <span class="logo-sub">TSURIGASAKI</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-controls="global-nav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
+      <a href="#benefits">魅力</a>
+      <a href="#scenes">過ごし方</a>
+      <a href="#facilities">設備</a>
+      <a href="#experience">食事・体験</a>
+      <a href="#access">アクセス</a>
+      <a href="#faq">FAQ</a>
+      <a href="#reservation">予約</a>
+      <a class="nav-cta" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ここからメイン画像エリアです。背景画像はCSSの .hero で変更できます -->
+    <section class="hero" aria-label="SEA-LIFE TSURIGASAKI メインビジュアル">
+      <div class="hero-content reveal">
+        <!-- この見出しを変更するとトップのキャッチコピーが変わります -->
+        <p class="eyebrow">Private Coastal Villa in Ichinomiya</p>
+        <h1>遊ぶも、寛ぐも、<br>自由に。</h1>
+        <p class="hero-copy">千葉・一宮の海近くに佇む、一日一組限定のプライベートヴィラ。温水プール、サウナ、ジャグジー、BBQを家族や仲間と貸切で楽しめます。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+          <a class="button button-secondary" href="#facilities">施設を見る</a>
+        </div>
+        <ul class="feature-tags" aria-label="施設の特徴">
+          <li>一棟貸切</li>
+          <li>温水プール</li>
+          <li>サウナ</li>
+          <li>最大19名</li>
+          <li>ペット相談可</li>
+          <li>海まで徒歩圏内</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ここから予約導線です。リンク先は script.js でまとめて変更できます -->
+    <section class="booking-strip" id="reservation" aria-label="予約確認">
+      <div>
+        <p class="eyebrow">Direct Booking</p>
+        <h2>まずは空室と料金をチェック。</h2>
+      </div>
+      <a class="button button-dark" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+    </section>
+
+    <!-- ここから魅力カードです。カードを増やす場合は article をコピーしてください -->
+    <section class="section" id="benefits">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Benefits</p>
+        <h2>SEA-LIFEで叶う、自由な滞在。</h2>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card reveal"><span>01</span><h3>一日一組限定</h3><p>周囲を気にせず、家族や仲間だけで過ごせる貸切空間。</p></article>
+        <article class="benefit-card reveal"><span>02</span><h3>温水プール</h3><p>昼も夜も楽しめる、滞在の中心になるプライベートプール。</p></article>
+        <article class="benefit-card reveal"><span>03</span><h3>サウナ＆ジャグジー</h3><p>遊んだ後は、心地よく整うリラックスタイムへ。</p></article>
+        <article class="benefit-card reveal"><span>04</span><h3>BBQ</h3><p>海近くの空気を感じながら、特別な食事時間を楽しめます。</p></article>
+        <article class="benefit-card reveal"><span>05</span><h3>最大19名</h3><p>三世代旅行や友人グループにも合う、大人数 宿泊 千葉の選択肢。</p></article>
+        <article class="benefit-card reveal"><span>06</span><h3>ペット相談可</h3><p>ペット可 貸別荘を探している方にも、事前相談で対応します。</p></article>
+      </div>
+    </section>
+
+    <!-- ここから過ごし方です。写真は images フォルダ内の同名ファイルを差し替えてください -->
+    <section class="section warm" id="scenes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Stay Scenes</p>
+        <h2>誰と訪れても、特別な一日になる。</h2>
+      </div>
+      <div class="scene-grid">
+        <article class="image-card reveal">
+          <img src="images/family-stay.jpg" alt="家族でプール付きヴィラに滞在するイメージ">
+          <div><p class="eyebrow">Family Stay</p><h3>家族だけの贅沢な休日。</h3><p>子どもはプールで遊び、大人はサウナやジャグジーで寛ぐ。三世代旅行にもぴったりの広さと設備を備えています。</p></div>
+        </article>
+        <article class="image-card reveal">
+          <img src="images/friends-bbq.jpg" alt="友人グループでBBQを楽しむイメージ">
+          <div><p class="eyebrow">Friends Trip</p><h3>仲間と語り合う、貸切の夜。</h3><p>BBQ、プール、リビングでの団らん。周囲を気にせず、思いきり楽しめる一棟貸切の空間です。</p></div>
+        </article>
+        <article class="image-card reveal">
+          <img src="images/dog-friendly.jpg" alt="ペットと海近くの貸別荘で過ごすイメージ">
+          <div><p class="eyebrow">Dog Friendly</p><h3>大切な家族と一緒に。</h3><p>ペットとの旅行にも対応。海近くのロケーションで、愛犬との思い出づくりにもおすすめです。</p></div>
+        </article>
+        <article class="image-card reveal">
+          <img src="images/surf-skate.jpg" alt="釣ヶ崎海岸エリアでサーフィンやスケートを楽しむイメージ">
+          <div><p class="eyebrow">Surf & Skate</p><h3>海とカルチャーを楽しむ滞在。</h3><p>釣ヶ崎海岸 宿泊の拠点として、サーフィンやスケートカルチャーを楽しめます。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ここからメイン訴求です。プール写真を最重要に見せるエリアです -->
+    <section class="feature-section">
+      <div class="feature-image reveal">
+        <img src="images/pool-main.jpg" alt="SEA-LIFE TSURIGASAKIの温水プールがあるプライベートヴィラ">
+      </div>
+      <div class="feature-text reveal">
+        <p class="eyebrow">Heated Pool</p>
+        <h2>温水プールのある、完全プライベートヴィラ。</h2>
+        <p>SEA-LIFEの中心にあるのは、季節を問わず楽しめる温水プール。子どもたちが遊ぶ昼の時間も、ライトアップされた夜の時間も、ここでしか味わえない特別な滞在を演出します。</p>
+        <p>千葉 温水プール 宿泊や千葉 貸切ヴィラ、一宮 貸別荘、サウナ付き ヴィラを探している方に、自由度の高い滞在をお届けします。</p>
+        <a class="button button-primary" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+      </div>
+    </section>
+
+    <!-- ここから設備一覧です。カードを増やす場合は article をコピーしてください -->
+    <section class="section" id="facilities">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Facilities</p>
+        <h2>滞在を満たす設備。</h2>
+      </div>
+      <div class="facility-grid">
+        <article class="facility-card reveal"><img src="images/pool.jpg" alt="温水プール"><h3>温水プール</h3></article>
+        <article class="facility-card reveal"><img src="images/sauna.jpg" alt="サウナ付きヴィラのサウナ"><h3>サウナ</h3></article>
+        <article class="facility-card reveal"><img src="images/jacuzzi.jpg" alt="ジャグジー"><h3>ジャグジー</h3></article>
+        <article class="facility-card reveal"><img src="images/bbq.jpg" alt="BBQ 宿泊 千葉のBBQスペース"><h3>BBQスペース</h3></article>
+        <article class="facility-card reveal"><img src="images/living-room.jpg" alt="広々リビング"><h3>広々リビング</h3></article>
+        <article class="facility-card reveal"><img src="images/bedroom.jpg" alt="ベッドルーム"><h3>ベッドルーム</h3></article>
+        <article class="facility-card reveal"><img src="images/kitchen.jpg" alt="キッチン"><h3>キッチン</h3></article>
+        <article class="facility-card reveal"><img src="images/parking.jpg" alt="駐車場"><h3>駐車場</h3></article>
+        <article class="facility-card reveal text-only"><h3>Wi-Fi</h3><p>滞在中も快適に過ごせる通信環境。</p></article>
+        <article class="facility-card reveal text-only"><h3>ペット相談可</h3><p>ご希望の場合は予約前にご相談ください。</p></article>
+      </div>
+    </section>
+
+    <!-- ここから食事・体験です。項目を増やす場合は article をコピーしてください -->
+    <section class="section warm" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Food & Experience</p>
+        <h2>滞在をもっと特別に。</h2>
+      </div>
+      <div class="experience-list">
+        <article class="experience-item reveal"><h3>BBQ</h3><p>家族や仲間と楽しめる定番の過ごし方。</p></article>
+        <article class="experience-item reveal"><h3>舟盛り</h3><p>海の近くならではの新鮮な味わい。</p></article>
+        <article class="experience-item reveal"><h3>朝食BOX</h3><p>彩り豊かな朝食で、ゆっくり始まる朝を。</p></article>
+        <article class="experience-item reveal"><h3>出張シェフ</h3><p>特別な夜にふさわしい、非日常の食体験。</p></article>
+        <article class="experience-item reveal"><h3>ヨガ</h3><p>海近くの空気を感じながら、心と体を整える時間。</p></article>
+        <article class="experience-item reveal"><h3>マッサージ</h3><p>滞在中のリラックスタイムに。</p></article>
+      </div>
+    </section>
+
+    <!-- ここにギャラリー写真を追加できます。figure をコピーして画像名と説明を変更してください -->
+    <section class="section" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>Photo Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="reveal"><img src="images/gallery-01.jpg" alt="Pool"><figcaption>Pool</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-02.jpg" alt="Sauna"><figcaption>Sauna</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-03.jpg" alt="Living"><figcaption>Living</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-04.jpg" alt="Bedroom"><figcaption>Bedroom</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-05.jpg" alt="BBQ"><figcaption>BBQ</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-06.jpg" alt="Night View"><figcaption>Night View</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-07.jpg" alt="Exterior"><figcaption>Exterior</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-08.jpg" alt="Experience"><figcaption>Experience</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-09.jpg" alt="Jacuzzi"><figcaption>Jacuzzi</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-10.jpg" alt="Kitchen"><figcaption>Kitchen</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-11.jpg" alt="Beach"><figcaption>Beach</figcaption></figure>
+        <figure class="reveal"><img src="images/gallery-12.jpg" alt="Family"><figcaption>Family</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ここから口コミです。口コミを増やす場合は article をコピーしてください -->
+    <section class="section warm" id="reviews">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>お客様の声</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card reveal"><p class="stars" aria-label="5つ星">★★★★★</p><p>「子どもたちがずっとプールで遊んでいて、家族全員で楽しめました。」</p><span>Family Guest</span></article>
+        <article class="review-card reveal"><p class="stars" aria-label="5つ星">★★★★★</p><p>「サウナとジャグジーが最高でした。夜の雰囲気も素敵です。」</p><span>Couple Stay</span></article>
+        <article class="review-card reveal"><p class="stars" aria-label="5つ星">★★★★★</p><p>「大人数でも広々使えて、友人グループでの旅行にぴったりでした。」</p><span>Friends Trip</span></article>
+      </div>
+    </section>
+
+    <!-- ここからFAQです。質問を増やす場合はこのブロックをコピーしてください -->
+    <section class="section" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item"><button type="button">プールはいつ利用できますか？<span>+</span></button><div class="faq-answer"><p>温水プールのため、季節を問わず楽しめます。詳細は予約時にご確認ください。</p></div></div>
+        <div class="faq-item"><button type="button">ペットと宿泊できますか？<span>+</span></button><div class="faq-answer"><p>ペット同伴については事前相談をお願いします。</p></div></div>
+        <div class="faq-item"><button type="button">BBQはできますか？<span>+</span></button><div class="faq-answer"><p>はい、BBQをお楽しみいただけます。食材やオプションについては事前にご確認ください。</p></div></div>
+        <div class="faq-item"><button type="button">何名まで宿泊できますか？<span>+</span></button><div class="faq-answer"><p>最大19名まで宿泊可能です。</p></div></div>
+        <div class="faq-item"><button type="button">駐車場はありますか？<span>+</span></button><div class="faq-answer"><p>敷地内に駐車スペースがあります。</p></div></div>
+        <div class="faq-item"><button type="button">海まではどのくらいですか？<span>+</span></button><div class="faq-answer"><p>釣ヶ崎海岸エリアまで徒歩圏内です。</p></div></div>
+      </div>
+    </section>
+
+    <!-- ここからアクセスです。Googleマップを入れる場合は map-placeholder の中に埋め込みコードを入れてください -->
+    <section class="section warm" id="access">
+      <div class="access-layout">
+        <div class="reveal">
+          <p class="eyebrow">Access</p>
+          <h2>Access</h2>
+          <p class="access-name">SEA-LIFE TSURIGASAKI<br>千葉県長生郡一宮町エリア</p>
+          <ul class="access-list">
+            <li>東京方面から車で約70分</li>
+            <li>海まで徒歩圏内</li>
+            <li>駐車場あり</li>
+          </ul>
+        </div>
+        <div class="map-placeholder reveal" aria-label="Googleマップ埋め込み用スペース">
+          <p>Google Map</p>
+          <span>ここにGoogleマップの埋め込みコードを入れられます</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ここから最後の予約導線です。背景画像はCSSの .final-cta で変更できます -->
+    <section class="final-cta">
+      <div class="final-cta-content reveal">
+        <p class="eyebrow">Book Your Stay</p>
+        <h2>次の休日は、みんなで貸切ヴィラへ。</h2>
+        <p>温水プール、サウナ、BBQ、海近ロケーション。SEA-LIFEで、自由に遊んで寛ぐ一日を。</p>
+        <a class="button button-primary" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ここからフッターです。必要に応じてリンク先を変更してください -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <p class="logo-main">SEA-LIFE</p>
+      <p class="logo-sub">TSURIGASAKI</p>
+    </div>
+    <nav class="footer-links" aria-label="フッターメニュー">
+      <a href="#facilities">お部屋</a>
+      <a href="#facilities">設備</a>
+      <a href="#experience">お食事</a>
+      <a href="#experience">体験</a>
+      <a href="#access">アクセス</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">キャンセルポリシー</a>
+      <a href="#">宿泊約款</a>
+      <a href="#">施設利用規約</a>
+    </nav>
+    <div class="sns-links">
+      <a href="#">Instagram</a>
+      <a href="#">LINE</a>
+    </div>
+    <p class="copyright">© SEA-LIFE TSURIGASAKI</p>
+  </footer>
+
+  <!-- スマホ下部固定CTAです。リンク先は script.js でまとめて変更できます -->
+  <a class="mobile-fixed-cta" href="#reservation" data-reservation-link>空室・料金を確認する</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
